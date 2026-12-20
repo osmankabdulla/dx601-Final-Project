@@ -1,65 +1,38 @@
-# DX 601 Final Project
+# Exploratory Iris Analysis and Principal Components
 
-## Instructions
+Correlation, numeric-target regression, PCA and outlier detection on Iris.
 
-You have three options for running the assignment notebook:
-* **Option A**: Download and run locally in your own Jupyter environment.
-* **Option B**: Open and run directly in GitHub Codespaces.
-* **Option C**: Upload and run in Google Colab.
+## Approach
+- Analyzed distributions and pairwise relationships.
+- Compared full-feature and single-feature linear regression.
+- Used PCA to visualize variance and outliers.
 
-Choose whichever option works best for your situation.
+## Recorded results
+- Recorded petal-width correlation with numeric target 0.9565; first retained components explained 97.76% of variance.
 
-### Downloading the Assignment from GitHub
+## Limitations
+Regression on a numeric species encoding is a mathematical exercise, not classifier accuracy.
 
-* Visit the homework repository. This should be where you found this README. Otherwise, you can find it in the [course homework repository list](https://github.com/orgs/bu-cds-dx601/repositories).
-* Click on **project.ipynb** to view the notebook.
-* Depending on your chosen option:
-  * **Option A or C**: Click on the notebook and select **Download Raw File** to save it to your local machine. Repeat this process for the four data files with names ending in ".tsv". <img width="221" height="85" alt="Image" src="https://github.com/user-attachments/assets/8d01095a-080b-45e3-98e9-7b1cf3dff054" />
-  * **Option B (Codespaces)**: You don't need to download; you will open the notebook directly in Codespaces.
+## Files and reproduction
+- [.gitignore](.gitignore)
+- [README.md](README.md)
+- [project.ipynb](project.ipynb)
+- [requirements.txt](requirements.txt)
 
-* **This assignment also includes 4 data files with names ending in TSV.** Download these files too.
+Install dependencies into an isolated Python environment:
 
-### Running the Notebook
+    python -m pip install -r requirements.txt
+    python -m pip install jupyterlab
+    jupyter lab
 
-#### Option A: As a Local File
 
-1. Open Jupyter (Anaconda, JupyterLab, or VS Code with Jupyter support).
-2. Navigate to the downloaded **project.ipynb**.
-3. Edit and run the notebook to complete the assignment.
-4. Make sure to save the notebook before continuing.
+Public PMLB Iris dataset, downloaded by notebook.
 
-#### Option B: Using GitHub Codespaces
+## Provenance and disclosure
+Boston University M.S. Data Science coursework. Portfolio presentation reorganized with AI assistance; original implementation and recorded analysis retained where available. Notebook-specific AI-use acknowledgments are preserved where present. Results checked against saved artifacts; notebooks not rerun end-to-end. Confirm sharing rights for coursework, course starter code, team work, and data before public distribution.
 
-1. Go to the repository for this homework. If necessary, you can find it again in the [course homework respositories list](https://github.com/orgs/bu-cds-dx601/repositories).
-2. Click the green **Code** button and select **Open with Codespaces > New codespace**.
-3. Once Codespaces launches, open **project.ipynb** directly from the Codespaces file list.
-4. Edit and run the notebook using the built-in JupyterLab interface.
-5. When finished, download the completed notebook: right-click the file in the Codespaces file tree → **Download**.
+### Original course references
 
-#### Option C: Using Google Colab
-
-* Upload to Colab:
-  * Open [Google Colab](https://colab.research.google.com/).
-  * (Optional: Read/View resources in **Welcome to Colab**.)
-  * Click on **File > Upload notebook** and
-    * Browse for your downloaded file, or
-    * Bypass the download step specified above and download from GitHub directly.
-* Edit and run the notebook as needed to complete the assignment.
-* Download the notebook:
-  * Be sure to **Restart the Kernel and Run All Cells** before downloading!
-  * Click on **File > Download > Download .ipynb** to save to your local directory.
-
-### Submitting the Notebook for Grading
-
-#### Gradescope Submission Guidelines
-
-* Upload your notebook using the Gradescope link in Blackboard.
-* Be sure you upload only one file, named **project.ipynb**.
-* You may resubmit before the deadline, but your last submission will determine the date and time of submission.
-* For full credit, you must submit it to Gradescope by midnight on Sunday, with a two-hour grace period.
-* Assignments submitted late will be penalized 10% per day, up to five days late, after which no assignment will be accepted.
-
-### After Submission
-
-* The autograder will provide immediate feedback on your grade.
-* If you believe some error has occurred, you may submit a regrade request; please be specific about which problems and what error you think occurred.
+- https://github.com/bu-cds-omds/dx500-examples
+- https://github.com/bu-cds-omds/dx601-examples
+- https://github.com/bu-cds-omds/dx602-examples
